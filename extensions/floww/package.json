@@ -24,8 +24,8 @@
     "dev": "vici develop"
   },
   "dependencies": {
-    "@vicinae/api": "^0.14.0",
-    "js-yaml": "^4.1.0",
+    "@vicinae/api": "^0.24.0",
+    "js-yaml": "^4.3.0",
     "toml": "^3.0.0"
   },
   "devDependencies": {
